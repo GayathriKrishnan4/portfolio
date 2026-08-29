@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary Meta Tags & SEO -->
+  <title>Gayathri Krishnan - MCA Student & Aspiring Software Developer | Portfolio</title>
+  <meta name="title" content="Gayathri Krishnan - MCA Student & Aspiring Software Developer" />
+  <meta name="description" content="Professional portfolio of Gayathri Krishnan, MCA student and aspiring software developer. Explore projects in Python, Django, PHP, MySQL, Web Development, and campus leadership." />
+  <meta name="keywords" content="Gayathri Krishnan, Software Developer, MCA, Python, Django, PHP, MySQL, Web Development, Portfolio, Kottayam, Kerala" />
+  <meta name="author" content="Gayathri Krishnan" />
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gayathrikrishnan.dev" />
+  <meta property="og:title" content="Gayathri Krishnan - MCA Student & Aspiring Software Developer" />
+  <meta property="og:description" content="Professional portfolio showcasing web development, database management, and software engineering projects." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200&auto=format&fit=crop" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:title" content="Gayathri Krishnan - Portfolio" />
+  <meta property="twitter:description" content="Explore Gayathri Krishnan's technical projects, internships, education, and skills." />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- ========================================================================
+       Header & Navigation Bar
+       ======================================================================== -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <!-- Logo -->
+      <a href="#hero" class="logo" id="nav-brand-logo" aria-label="Gayathri Krishnan Home">
+        <div class="logo-badge" id="logo-badge-icon">GK</div>
+        <span class="logo-text">Gayathri Krishnan</span>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="nav-link" id="nav-link-about">About</a></li>
+          <li><a href="#skills" class="nav-link" id="nav-link-skills">Skills</a></li>
+          <li><a href="#experience" class="nav-link" id="nav-link-experience">Experience</a></li>
+          <li><a href="#projects" class="nav-link" id="nav-link-projects">Projects</a></li>
+          <li><a href="#education" class="nav-link" id="nav-link-education">Education</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="icon icon-sm" id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="icon icon-sm" id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- View Resume Header CTA Button -->
+        <button class="btn btn-secondary btn-sm js-open-resume-modal" id="header-resume-btn" aria-label="View Resume">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+            <polyline points="10 9 9 9 8 9"></polyline>
+          </svg>
+          <span>Resume</span>
+        </button>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg class="icon" id="hamburger-icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon" id="hamburger-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       1. Hero Section
+       ======================================================================== -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <!-- Left Column: Introduction & Primary CTA -->
+      <div class="hero-content reveal-on-scroll" id="hero-content-block">
+        <div class="hero-badge" id="hero-availability-badge">
+          <span class="hero-status-pulse"></span>
+          <span>Available for Developer Internships & Roles</span>
+        </div>
+
+        <h1 class="hero-title" id="hero-main-title">
+          Hi, I'm <span class="highlight">Gayathri Krishnan</span>
+        </h1>
+
+        <div class="hero-subtitle" id="hero-role-title">
+          MCA Student & Aspiring Software Developer
+        </div>
+
+        <p class="hero-desc" id="hero-description-text">
+          Motivated BCA graduate currently pursuing MCA at Mangalam College of Engineering. Strong foundation in computer applications, database development, and full CRUD software engineering. Passionate about building robust web systems and solving real-world challenges.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-actions" id="hero-cta-actions">
+          <a href="#projects" class="btn btn-primary" id="hero-btn-projects">
+            <span>View My Work</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+
+          <button class="btn btn-secondary js-open-resume-modal" id="hero-btn-resume">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Resume</span>
+          </button>
+        </div>
+
+        <!-- Social & Direct Professional Links -->
+        <div class="hero-socials" id="hero-social-links-bar">
+          <span class="hero-social-label">Connect:</span>
+          
+          <a href="https://linkedin.com/in/gayathrik-krishnan" target="_blank" rel="noopener noreferrer" class="social-link" id="hero-link-linkedin" title="LinkedIn Profile" aria-label="LinkedIn Profile">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+
+          <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="social-link" id="hero-link-github" title="GitHub Profile" aria-label="GitHub Profile">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+
+          <a href="mailto:gayathrik7008@gmail.com" class="social-link" id="hero-link-email" title="Send Email" aria-label="Send Email">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+
+          <a href="tel:+919689339323" class="social-link" id="hero-link-phone" title="Call Direct" aria-label="Call Direct">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Profile & Quick Highlights Card -->
+      <div class="hero-visual reveal-on-scroll" id="hero-visual-card">
+        <div class="hero-card-main">
+          <div class="hero-card-header">
+            <div class="profile-avatar-box" id="hero-avatar-box">GK</div>
+            <div class="profile-meta">
+              <h3>Gayathri Krishnan</h3>
+              <p>MCA Candidate • Software Developer</p>
+            </div>
+          </div>
+
+          <!-- Quick Stats Grid -->
+          <div class="quick-stats-grid">
+            <div class="stat-item" id="hero-stat-edu">
+              <div class="stat-number">MCA</div>
+              <div class="stat-label">Currently Pursuing</div>
+            </div>
+            <div class="stat-item" id="hero-stat-intern">
+              <div class="stat-number">1+ Yr</div>
+              <div class="stat-label">Internship Experience</div>
+            </div>
+            <div class="stat-item" id="hero-stat-proj">
+              <div class="stat-number">4+</div>
+              <div class="stat-label">Major Projects</div>
+            </div>
+            <div class="stat-item" id="hero-stat-mentor">
+              <div class="stat-number">Lead</div>
+              <div class="stat-label">Git / GitHub Mentor</div>
+            </div>
+          </div>
+
+          <div class="hero-location-tag" id="hero-location-info">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Kottayam, Kerala, India</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       2. About Section
+       ======================================================================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-badge">About Me</div>
+        <h2 class="section-title">Academic Background & Core Strengths</h2>
+        <p class="section-subtitle">A motivated technologist dedicated to clean software development and collaborative problem solving.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Main Bio & Highlights -->
+        <div class="about-text reveal-on-scroll" id="about-text-content">
+          <p class="about-lead">
+            Motivated BCA graduate currently pursuing Master of Computer Applications (MCA) at Mangalam College of Engineering, with a strong foundation in computer applications, programming, and software development.
+          </p>
+          <p>
+            Skilled in communication and teamwork, with a proven ability to explain complex technical concepts clearly and collaborate effectively in multidisciplinary team environments. Experienced with database design, backend application development, and leading workshops for peers.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-card" id="about-hl-foundation">
+              <div class="highlight-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Software & Database Engineering</h4>
+                <p>Hands-on development with Python, Django, PHP, and MySQL, with practical focus on CRUD logic and database optimization.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card" id="about-hl-collab">
+              <div class="highlight-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Leadership & Technical Mentoring</h4>
+                <p>Serves as College Union 3rd Year Representative, Placement Coordinator, and leads Git/GitHub sessions for junior students.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar Summary Box -->
+        <div class="about-sidebar reveal-on-scroll" id="about-summary-card">
+          <div class="about-sidebar-card">
+            <h3>Quick Profile</h3>
+            <ul class="info-list">
+              <li class="info-row">
+                <span class="info-label">Name:</span>
+                <span class="info-val">Gayathri Krishnan</span>
+              </li>
+              <li class="info-row">
+                <span class="info-label">Degree:</span>
+                <span class="info-val">MCA (Pursuing)</span>
+              </li>
+              <li class="info-row">
+                <span class="info-label">Undergrad:</span>
+                <span class="info-val">BCA (2022 – 2025)</span>
+              </li>
+              <li class="info-row">
+                <span class="info-label">Location:</span>
+                <span class="info-val">Kottayam, Kerala, India</span>
+              </li>
+              <li class="info-row">
+                <span class="info-label">Email:</span>
+                <span class="info-val"><a href="mailto:gayathrik7008@gmail.com">gayathrik7008@gmail.com</a></span>
+              </li>
+              <li class="info-row">
+                <span class="info-label">Phone:</span>
+                <span class="info-val"><a href="tel:+919689339323">+91 9689339323</a></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. Skills Section
+       ======================================================================== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-badge">Technical Stack</div>
+        <h2 class="section-title">Skills & Proficiencies</h2>
+        <p class="section-subtitle">A transparent overview of technical competencies, tools, and personal strengths based on my resume.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- 1. Programming -->
+        <div class="skill-category-card reveal-on-scroll" id="skill-cat-programming">
+          <div class="category-header">
+            <div class="category-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Python</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>PHP</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>C</span>
+          </div>
+        </div>
+
+        <!-- 2. Web Technologies -->
+        <div class="skill-category-card reveal-on-scroll" id="skill-cat-web">
+          <div class="category-header">
+            <div class="category-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3>Web Technologies</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><span class="skill-badge-dot"></span>HTML</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>CSS</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>JavaScript</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Bootstrap</span>
+          </div>
+        </div>
+
+        <!-- 3. Databases -->
+        <div class="skill-category-card reveal-on-scroll" id="skill-cat-db">
+          <div class="category-header">
+            <div class="category-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><span class="skill-badge-dot"></span>MySQL</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Database Development</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>CRUD Operations</span>
+          </div>
+        </div>
+
+        <!-- 4. Tools & Concepts -->
+        <div class="skill-category-card reveal-on-scroll" id="skill-cat-tools">
+          <div class="category-header">
+            <div class="category-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <h3>Tools & Concepts</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Cloud Computing</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Android Development</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Git & GitHub</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Project Management</span>
+          </div>
+        </div>
+
+        <!-- 5. Soft Skills -->
+        <div class="skill-category-card reveal-on-scroll" id="skill-cat-soft">
+          <div class="category-header">
+            <div class="category-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Communication</span>
+            <span class="skill-pill">Leadership</span>
+            <span class="skill-pill">Presentation</span>
+            <span class="skill-pill">Teamwork</span>
+            <span class="skill-pill">Time Management</span>
+            <span class="skill-pill">Adaptability</span>
+            <span class="skill-pill">Problem Solving</span>
+          </div>
+        </div>
+
+        <!-- 6. Languages -->
+        <div class="skill-category-card reveal-on-scroll" id="skill-cat-languages">
+          <div class="category-header">
+            <div class="category-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Malayalam (Native)</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>English</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Hindi</span>
+            <span class="skill-pill"><span class="skill-badge-dot"></span>Marathi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. Experience & Mentoring Section
+       ======================================================================== -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-badge">Career & Roles</div>
+        <h2 class="section-title">Experience & Mentorship</h2>
+        <p class="section-subtitle">Hands-on industry internships and student leadership contributions.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Experience Item 1: Database Developer Intern -->
+        <div class="timeline-item reveal-on-scroll" id="exp-item-cntrlupskill">
+          <div class="timeline-marker">
+            <div class="timeline-marker-inner"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-title-group">
+                <h3>Database Developer Intern</h3>
+                <div class="timeline-company">CntrlUpSkill</div>
+              </div>
+              <span class="timeline-meta">1 Year Duration</span>
+            </div>
+            <ul class="timeline-responsibilities">
+              <li>Completed intensive year-long internship training focused on database development.</li>
+              <li>Participated in ideathons and hackathons, gaining hands-on problem-solving and collaboration experience.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag-badge">Database Development</span>
+              <span class="tag-badge">MySQL</span>
+              <span class="tag-badge">Ideathons & Hackathons</span>
+              <span class="tag-badge">Data Design</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 2: Web Development Intern -->
+        <div class="timeline-item reveal-on-scroll" id="exp-item-cognifyz">
+          <div class="timeline-marker">
+            <div class="timeline-marker-inner"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-title-group">
+                <h3>Web Development Intern</h3>
+                <div class="timeline-company">Cognifyz Technologies</div>
+              </div>
+              <span class="timeline-meta">1 Month Duration</span>
+            </div>
+            <ul class="timeline-responsibilities">
+              <li>Built custom web scrapers to automate data extraction.</li>
+              <li>Developed web applications implementing full CRUD operations.</li>
+              <li>Implemented logic for web-based games and interactive modules.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag-badge">Web Scraping</span>
+              <span class="tag-badge">CRUD Operations</span>
+              <span class="tag-badge">JavaScript</span>
+              <span class="tag-badge">HTML / CSS</span>
+              <span class="tag-badge">Interactive Modules</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 3: Peer Mentorship & Technical Trainer -->
+        <div class="timeline-item reveal-on-scroll" id="exp-item-mentorship">
+          <div class="timeline-marker">
+            <div class="timeline-marker-inner"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-title-group">
+                <h3>Technical Trainer & Peer Mentor</h3>
+                <div class="timeline-company">Mangalam College of Engineering</div>
+              </div>
+              <span class="timeline-meta">Campus Role</span>
+            </div>
+            <ul class="timeline-responsibilities">
+              <li>Conducts technical classes and practical training sessions on Git and GitHub for junior students.</li>
+              <li>Instructs peers on project management methodologies, version control best practices, and collaborative workflows.</li>
+              <li>Actively guides students through software project design and ideathons.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag-badge">Git & GitHub</span>
+              <span class="tag-badge">Project Management</span>
+              <span class="tag-badge">Technical Instruction</span>
+              <span class="tag-badge">Mentorship</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. Projects Section
+       ======================================================================== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-badge">Portfolio</div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Real-world applications built with Python, Django, PHP, MySQL, and Modern Web Stacks.</p>
+      </div>
+
+      <!-- Project Filter Pills -->
+      <div class="project-filters reveal-on-scroll" id="project-filter-controls">
+        <button class="filter-btn active" data-filter="all" id="filter-btn-all">All Projects (4)</button>
+        <button class="filter-btn" data-filter="python" id="filter-btn-python">Python & Django</button>
+        <button class="filter-btn" data-filter="php" id="filter-btn-php">PHP & MySQL</button>
+        <button class="filter-btn" data-filter="blockchain" id="filter-btn-blockchain">Blockchain & Security</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-container">
+        
+        <!-- Project 1: Caredose -->
+        <div class="project-card featured reveal-on-scroll" data-categories="python django" id="proj-card-caredose">
+          <div class="project-card-banner"></div>
+          <div class="project-card-body">
+            <span class="project-badge-featured">Featured</span>
+            <h3 class="project-title">Caredose: A Medication Reminder System</h3>
+            <p class="project-description">
+              Developed an automated medication tracking and reminder platform to ensure timely dosage management and patient health compliance.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-chip">Python</span>
+              <span class="tech-chip">Django</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" title="View Source on GitHub">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Explore Project">
+                <span>View Details</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Doctor Appointment Management System -->
+        <div class="project-card featured reveal-on-scroll" data-categories="php mysql web" id="proj-card-doctor-system">
+          <div class="project-card-banner"></div>
+          <div class="project-card-body">
+            <span class="project-badge-featured">Featured</span>
+            <h3 class="project-title">Doctor Appointment Management System</h3>
+            <p class="project-description">
+              Developed a web-based system for scheduling doctor appointments efficiently, enabling patients to choose healthcare providers and available time slots easily.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-chip">HTML</span>
+              <span class="tech-chip">CSS</span>
+              <span class="tech-chip">PHP</span>
+              <span class="tech-chip">JavaScript</span>
+              <span class="tech-chip">MySQL</span>
+              <span class="tech-chip">Bootstrap</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" title="View Source on GitHub">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Explore Project">
+                <span>View Details</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Security Enhancement of Forensic Evidence using Blockchain -->
+        <div class="project-card reveal-on-scroll" data-categories="python django blockchain" id="proj-card-blockchain-forensic">
+          <div class="project-card-banner"></div>
+          <div class="project-card-body">
+            <h3 class="project-title">Security Enhancement of Forensic Evidence using Blockchain</h3>
+            <p class="project-description">
+              Designed a system to improve the security and integrity of forensic evidence using blockchain, focusing on maintaining tamper-proof records in the criminal justice system.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-chip">Python</span>
+              <span class="tech-chip">Django</span>
+              <span class="tech-chip">Android Studio</span>
+              <span class="tech-chip">CSS</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" title="View Source on GitHub">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Explore Project">
+                <span>View Details</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Teacher Feedback System -->
+        <div class="project-card reveal-on-scroll" data-categories="php mysql web" id="proj-card-teacher-feedback">
+          <div class="project-card-banner"></div>
+          <div class="project-card-body">
+            <h3 class="project-title">Teacher Feedback System</h3>
+            <p class="project-description">
+              Built a web application to collect and analyze student feedback for teachers, streamlining performance evaluations and academic reporting.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-chip">HTML</span>
+              <span class="tech-chip">Bootstrap</span>
+              <span class="tech-chip">CSS</span>
+              <span class="tech-chip">JavaScript</span>
+              <span class="tech-chip">PHP</span>
+              <span class="tech-chip">MySQL</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" title="View Source on GitHub">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Explore Project">
+                <span>View Details</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. Education & Campus Leadership
+       ======================================================================== -->
+  <section class="education" id="education">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-badge">Qualifications & Leadership</div>
+        <h2 class="section-title">Education & Campus Governance</h2>
+        <p class="section-subtitle">Academic degrees and student leadership responsibilities.</p>
+      </div>
+
+      <div class="dual-column-grid">
+        <!-- Column 1: Academic Education -->
+        <div class="edu-column reveal-on-scroll" id="edu-column-block">
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            <span>Education</span>
+          </h3>
+
+          <div class="cards-stack">
+            <!-- MCA -->
+            <div class="edu-card" id="edu-mca">
+              <div class="edu-card-top">
+                <div class="edu-degree">Master of Computer Applications (MCA)</div>
+                <span class="edu-period">Pursuing</span>
+              </div>
+              <div class="edu-institution">Mangalam College of Engineering, Ettumanoor</div>
+              <div class="edu-location">Kottayam, Kerala</div>
+            </div>
+
+            <!-- BCA -->
+            <div class="edu-card" id="edu-bca">
+              <div class="edu-card-top">
+                <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+                <span class="edu-period">2022 – 2025</span>
+              </div>
+              <div class="edu-institution">BVM Holy Cross College, Cherpunkal</div>
+              <div class="edu-location">Kottayam, Kerala</div>
+            </div>
+
+            <!-- CBSE 12th -->
+            <div class="edu-card" id="edu-12th">
+              <div class="edu-card-top">
+                <div class="edu-degree">CBSE 12th Standard</div>
+                <span class="edu-period">July 22, 2022</span>
+              </div>
+              <div class="edu-institution">Chavara Public School, Pala</div>
+              <div class="edu-location">Pala, Kerala</div>
+            </div>
+
+            <!-- CBSE 10th -->
+            <div class="edu-card" id="edu-10th">
+              <div class="edu-card-top">
+                <div class="edu-degree">CBSE 10th Standard</div>
+                <span class="edu-period">July 15, 2020</span>
+              </div>
+              <div class="edu-institution">Scottish Academy, Parbhani</div>
+              <div class="edu-location">Parbhani, Maharashtra</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Campus Leadership & Representation -->
+        <div class="leadership-column reveal-on-scroll" id="leadership-column-block">
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="7"></circle>
+              <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+            </svg>
+            <span>Campus Roles & Achievements</span>
+          </h3>
+
+          <div class="cards-stack">
+            <!-- Role 1: College Union Member -->
+            <div class="leadership-card" id="role-union">
+              <div class="leadership-card-header">
+                <div class="leadership-icon-box">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <div class="leadership-title">College Union Member & 3rd Year Representative</div>
+                  <div class="leadership-org">Mangalam College of Engineering & BCA Representative</div>
+                </div>
+              </div>
+              <p>Elected representative advocating student interests, organizing academic/cultural events, and coordinating student body initiatives.</p>
+            </div>
+
+            <!-- Role 2: Placement Coordinator -->
+            <div class="leadership-card" id="role-placement">
+              <div class="leadership-card-header">
+                <div class="leadership-icon-box">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="leadership-title">Placement Coordinator & Class Representative</div>
+                  <div class="leadership-org">Department Student Council</div>
+                </div>
+              </div>
+              <p>Acts as official liaison between corporate recruiters, training & placement cell, faculty, and peer batchmates.</p>
+            </div>
+
+            <!-- Role 3: Hackathons & Ideathons -->
+            <div class="leadership-card" id="role-hackathons">
+              <div class="leadership-card-header">
+                <div class="leadership-icon-box">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                </div>
+                <div>
+                  <div class="leadership-title">Hackathons & Ideathons Participant</div>
+                  <div class="leadership-org">Inter-College & State Level Events</div>
+                </div>
+              </div>
+              <p>Competed in multiple ideathons and technical hackathons, formulating rapid prototypes in blockchain, healthcare tech, and automated systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. Contact Section
+       ======================================================================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-badge">Get In Touch</div>
+        <h2 class="section-title">Let's Connect & Collaborate</h2>
+        <p class="section-subtitle">Open to developer internship opportunities, software engineering roles, and technical discussions.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Direct Contact Information with Copy Actions -->
+        <div class="contact-info-panel reveal-on-scroll" id="contact-info-block">
+          
+          <!-- Email Card -->
+          <div class="contact-card-item" id="contact-card-email">
+            <div class="contact-item-left">
+              <div class="contact-item-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-item-details">
+                <h4>Email Address</h4>
+                <a href="mailto:gayathrik7008@gmail.com">gayathrik7008@gmail.com</a>
+              </div>
+            </div>
+            <button class="copy-btn js-copy-btn" data-copy-text="gayathrik7008@gmail.com" title="Copy Email" aria-label="Copy Email">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Phone Card -->
+          <div class="contact-card-item" id="contact-card-phone">
+            <div class="contact-item-left">
+              <div class="contact-item-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-item-details">
+                <h4>Phone Number</h4>
+                <a href="tel:+919689339323">+91 9689339323</a>
+              </div>
+            </div>
+            <button class="copy-btn js-copy-btn" data-copy-text="+91 9689339323" title="Copy Phone Number" aria-label="Copy Phone Number">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Location Card -->
+          <div class="contact-card-item" id="contact-card-address">
+            <div class="contact-item-left">
+              <div class="contact-item-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-item-details">
+                <h4>Address & Location</h4>
+                <p>Vettikattukunnel House, Mevada, Pala P.O, Kottayam, Kerala, India</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional Profiles Card -->
+          <div class="contact-card-item" id="contact-card-profiles">
+            <div class="contact-item-left">
+              <div class="contact-item-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <div class="contact-item-details">
+                <h4>Professional Profiles</h4>
+                <p>
+                  <a href="https://linkedin.com/in/gayathrik-krishnan" target="_blank" rel="noopener noreferrer" style="margin-right: 12px;">LinkedIn ↗</a>
+                  <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Direct Message Form -->
+        <div class="contact-form-wrapper reveal-on-scroll" id="contact-form-container">
+          <div class="contact-form-card">
+            <h3>Send a Message</h3>
+            <p>Fill out the form below or write directly to my email.</p>
+
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Your Name</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="e.g. Alex Johnson" required />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Your Email</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="e.g. alex@company.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input type="text" id="contact-subject" class="form-input" placeholder="Internship Opportunity / Project Inquiry" required />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea id="contact-message" class="form-textarea" placeholder="Hello Gayathri, I came across your portfolio and would like to discuss..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="btn-submit-contact" style="width: 100%;">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                <span>Send Message</span>
+              </button>
+
+              <div id="form-status" class="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       Footer
+       ======================================================================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Gayathri Krishnan</h3>
+          <p>MCA Student & Aspiring Software Developer • Kottayam, Kerala</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://linkedin.com/in/gayathrik-krishnan" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn" aria-label="LinkedIn">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://github.com/GayathriKrishnan4" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub" aria-label="GitHub">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+          <a href="mailto:gayathrik7008@gmail.com" class="social-link" title="Email" aria-label="Email">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2025 Gayathri Krishnan. All rights reserved.</div>
+        <div>Built with HTML5, CSS3 & Vanilla JavaScript</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       Back To Top Button
+       ======================================================================== -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" title="Scroll to top">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- ========================================================================
+       Interactive Resume Modal
+       ======================================================================== -->
+  <div class="modal-overlay" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="resume-modal-title">Gayathri Krishnan — Official Resume</h3>
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <button class="btn btn-secondary btn-sm" id="print-resume-btn" title="Print Resume">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span>Print / PDF</span>
+          </button>
+          <button class="btn btn-primary btn-sm" id="download-pdf-btn" title="Download Resume Document">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download</span>
+          </button>
+          <button class="modal-close-btn js-close-resume-modal" aria-label="Close modal">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="resume-preview-sheet" id="resume-printable-area">
+          <h1>GAYATHRI KRISHNAN</h1>
+          <div class="res-title">MCA Student & Aspiring Software Developer</div>
+          <div class="res-contact">
+            Phone: +91 9689339323 | Email: gayathrik7008@gmail.com<br />
+            Address: Vettikattukunnel House, Mevada, Pala P.O, Kottayam, Kerala, India<br />
+            LinkedIn: linkedin.com/in/gayathrik-krishnan | GitHub: github.com/GayathriKrishnan4
+          </div>
+
+          <div class="res-section-title">ABOUT ME</div>
+          <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 12px;">
+            Motivated BCA graduate currently pursuing MCA, with a strong foundation in computer applications, programming, and software development. Skilled in communication and teamwork, with the ability to explain complex technical concepts clearly and collaborate effectively in team environments.
+          </p>
+
+          <div class="res-section-title">EDUCATION</div>
+          <div style="margin-bottom: 10px;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>Master of Computer Applications (MCA)</span>
+              <span>Pursuing</span>
+            </div>
+            <div class="res-item-sub">Mangalam College of Engineering, Ettumanoor</div>
+          </div>
+          <div style="margin-bottom: 10px;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>Bachelor of Computer Applications (BCA)</span>
+              <span>2022 – 2025</span>
+            </div>
+            <div class="res-item-sub">BVM Holy Cross College, Cherpunkal</div>
+          </div>
+          <div style="margin-bottom: 10px;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>CBSE 12th</span>
+              <span>July 22, 2022</span>
+            </div>
+            <div class="res-item-sub">Chavara Public School, Pala</div>
+          </div>
+          <div style="margin-bottom: 14px;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>CBSE 10th</span>
+              <span>July 15, 2020</span>
+            </div>
+            <div class="res-item-sub">Scottish Academy, Parbhani, Maharashtra</div>
+          </div>
+
+          <div class="res-section-title">EXPERIENCE</div>
+          <div style="margin-bottom: 12px;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>Database Developer Intern | CntrlUpSkill</span>
+              <span>1 Year</span>
+            </div>
+            <ul style="margin: 6px 0 0 20px; font-size: 0.9rem; line-height: 1.5;">
+              <li>Completed intensive year-long internship training focused on database development.</li>
+              <li>Participated in ideathons and hackathons, gaining hands-on problem-solving and collaboration experience.</li>
+            </ul>
+          </div>
+          <div style="margin-bottom: 14px;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>Web Development Intern | Cognifyz Technologies</span>
+              <span>1 Month</span>
+            </div>
+            <ul style="margin: 6px 0 0 20px; font-size: 0.9rem; line-height: 1.5;">
+              <li>Built custom web scrapers to automate data extraction.</li>
+              <li>Developed web applications implementing full CRUD operations.</li>
+              <li>Implemented logic for web-based games and interactive modules.</li>
+            </ul>
+          </div>
+
+          <div class="res-section-title">PROJECTS</div>
+          <div style="margin-bottom: 10px;">
+            <div class="res-item-title">Caredose: A Medication Reminder System</div>
+            <div style="font-size: 0.9rem;">Developed an automated medication tracking and reminder platform to ensure timely dosage management.</div>
+            <div style="font-size: 0.85rem; color: #475569;">Technologies: Python, Django</div>
+          </div>
+          <div style="margin-bottom: 10px;">
+            <div class="res-item-title">Doctor Appointment Management System</div>
+            <div style="font-size: 0.9rem;">Developed a web-based system for scheduling doctor appointments efficiently, enabling patients to choose healthcare providers and time slots easily.</div>
+            <div style="font-size: 0.85rem; color: #475569;">Technologies: HTML, CSS, PHP, JavaScript, MySQL, Bootstrap</div>
+          </div>
+          <div style="margin-bottom: 10px;">
+            <div class="res-item-title">Security Enhancement of Forensic Evidence using Blockchain</div>
+            <div style="font-size: 0.9rem;">Designed a system to improve the security and integrity of forensic evidence using blockchain, focusing on maintaining tamper-proof records in the criminal justice system.</div>
+            <div style="font-size: 0.85rem; color: #475569;">Technologies: Python, Django, Android Studio, CSS</div>
+          </div>
+          <div style="margin-bottom: 14px;">
+            <div class="res-item-title">Teacher Feedback System</div>
+            <div style="font-size: 0.9rem;">Built a web application to collect and analyze student feedback for teachers.</div>
+            <div style="font-size: 0.85rem; color: #475569;">Technologies: HTML, Bootstrap, CSS, JavaScript, PHP, MySQL</div>
+          </div>
+
+          <div class="res-section-title">TECHNICAL SKILLS</div>
+          <div style="font-size: 0.9rem; line-height: 1.6;">
+            <strong>Programming:</strong> C, Python, PHP<br />
+            <strong>Web Technologies:</strong> HTML, CSS, JavaScript, Bootstrap<br />
+            <strong>Database:</strong> MySQL<br />
+            <strong>Tools & Concepts:</strong> Cloud Computing, Android Development, Git/GitHub, Project Management
+          </div>
+
+          <div class="res-section-title">SOFT SKILLS & LANGUAGES</div>
+          <div style="font-size: 0.9rem; line-height: 1.6;">
+            <strong>Soft Skills:</strong> Communication, Leadership, Presentation, Teamwork, Time Management, Adaptability, Problem Solving<br />
+            <strong>Languages:</strong> Malayalam (Native), English, Hindi, Marathi
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Execution -->
+  <script src="./script.js"></script>
+</body>
+</html>
